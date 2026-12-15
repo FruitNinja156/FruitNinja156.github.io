@@ -75,8 +75,8 @@ window.SITE = {
   project: {
     name: 'BirrN', from: '2024-09', mono: 'Bn', img: 'logos/birrn.png',
     links: [
-      { label: 'Telegram', href: 'https://t.me/BirrN_Official' },
-      { label: 'LinkedIn', href: 'https://www.linkedin.com/company/birrn/' }
+      { label: 'Telegram', icon: 'telegram', href: 'https://t.me/BirrN_Official' },
+      { label: 'LinkedIn', icon: 'linkedin', href: 'https://www.linkedin.com/company/birrn/' }
     ],
     text: 'Hourly market information from the Ethiopian Securities Exchange, with automated daily and weekly summaries of gains and losses.'
   },
