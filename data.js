@@ -73,7 +73,7 @@ window.SITE = {
   ],
 
   project: {
-    name: 'BirrN', from: '2024-09', mono: 'Bn', img: 'logos/birrn.png',
+    name: 'BirrN', from: '2025', mono: 'Bn', img: 'logos/birrn.png',
     links: [
       { label: 'Telegram', icon: 'telegram', href: 'https://t.me/BirrN_Official' },
       { label: 'LinkedIn', icon: 'linkedin', href: 'https://www.linkedin.com/company/birrn/' }
@@ -121,6 +121,7 @@ SITE.systems = [
 window.esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 window.fmt = ym => {
   if (!ym) return 'Present';
+  if (!ym.includes('-')) return ym; // year only
   const [y, m] = ym.split('-').map(Number);
   return new Date(y, m - 1, 1).toLocaleString('en', { month: 'short', year: 'numeric' });
 };
