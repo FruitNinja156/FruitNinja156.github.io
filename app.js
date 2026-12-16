@@ -35,7 +35,7 @@
   let lay=null,pos=LAY.wide.pos;
   const sys=S.systems;
   const orgs={BirrN:{...S.project,company:'BirrN',short:'BirrN'}};J.forEach(j=>orgs[j.short]=j);
-  const src=o=>o.img?BASE+o.img:o.logo?`https://www.google.com/s2/favicons?domain=${o.logo}&sz=128`:'';
+  const src=o=>o.img?BASE+o.img:'';
   const nodesHTML=()=>sys.map((s,i)=>{const[x,y,w,h]=pos[s.id];return`
     <g class="node${s.id==='mon'?' pk':''}" style="--n:${i}" data-id="${s.id}" transform="translate(${x} ${y})" tabindex="0" role="button" aria-pressed="false" aria-label="${esc(s.name)}">
       <rect width="${w}" height="${h}" rx="8"/>

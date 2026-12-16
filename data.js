@@ -13,10 +13,10 @@ window.SITE = {
   ],
   intro: 'I run IT infrastructure at Ethiopia’s capital markets regulator: identity, the data center, Microsoft 365, and the monitoring that keeps it all up. Before that I implemented systems for clients at V-Tech Solutions and did IT support at Safaricom Ethiopia.',
 
-  // img: logo file in logos/; logo: a domain whose site icon is shown instead; mono: fallback initials
+  // img: logo file in logos/; mono: initials shown if there's no logo
   jobs: [
     {
-      company: 'Ethiopian Capital Market Authority', short: 'ECMA', mono: 'EC', logo: 'ecma.gov.et',
+      company: 'Ethiopian Capital Market Authority', short: 'ECMA', mono: 'EC', img: 'logos/ecma.png',
       place: 'Addis Ababa', from: '2024-02', to: null,
       roles: [
         { title: 'Senior IT Officer II', from: '2025-01', to: null },
@@ -65,12 +65,12 @@ window.SITE = {
     }
   ],
 
-  education: { school: 'Unity University', mono: 'UU', logo: 'uu.edu.et', degree: 'BSc, Computer Science', from: '2017-09', to: '2021-11' },
+  education: { school: 'Unity University', mono: 'UU', img: 'logos/unity.png', degree: 'BSc, Computer Science', from: '2017-09', to: '2021-11' },
 
   certs: [
     // id: credential ID as shown on LinkedIn; url: the "Show credential" link. Both appear only once filled in.
-    { name: 'Azure Fundamentals', issuer: 'Microsoft', mono: 'MS', logo: 'microsoft.com', id: 'F9C4E03522200521', url: 'https://learn.microsoft.com/api/credentials/share/en-us/FirewFireyhun-4410/F9C4E03522200521?sharingId' },
-    { name: 'Certified Cloud Practitioner', issuer: 'AWS', mono: 'AWS', logo: 'aws.amazon.com', id: '78221b3f73eb4d758fe30f5212182b94', url: 'https://www.credly.com/badges/9ba47f1d-add3-4c0c-b40e-31f07af30ef9/public_url' }
+    { name: 'Azure Fundamentals', issuer: 'Microsoft', mono: 'MS', img: 'logos/microsoft.png', id: 'F9C4E03522200521', url: 'https://learn.microsoft.com/api/credentials/share/en-us/FirewFireyhun-4410/F9C4E03522200521?sharingId' },
+    { name: 'Certified Cloud Practitioner', issuer: 'AWS', mono: 'AWS', img: 'logos/aws.png', id: '78221b3f73eb4d758fe30f5212182b94', url: 'https://www.credly.com/badges/9ba47f1d-add3-4c0c-b40e-31f07af30ef9/public_url' }
   ],
 
   project: {
@@ -128,5 +128,4 @@ window.fmt = ym => {
 };
 window.logo = (o, cls = 'logo') =>
   `<span class="${cls}${o.bleed ? ' bleed' : ''}" aria-hidden="true"><b>${esc(o.mono)}</b>${
-    o.img ? `<img src="${esc(BASE + o.img)}" alt="" draggable="false">`
-    : o.logo ? `<img src="https://www.google.com/s2/favicons?domain=${esc(o.logo)}&sz=128" alt="" draggable="false" referrerpolicy="no-referrer">` : ''}</span>`;
+    o.img ? `<img src="${esc(BASE + o.img)}" alt="" draggable="false">` : ''}</span>`;
