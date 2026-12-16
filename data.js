@@ -4,7 +4,8 @@ window.SITE = {
   name: 'Firew Fireyhun',
   title: 'Senior IT & Cloud Infrastructure',
   location: 'Addis Ababa, Ethiopia',
-  email: 'ffireyhun156@gmail.com',
+  // kept in two parts so simple address-harvesting bots don't match it
+  email: ['ffireyhun156', 'gmail.com'].join('@'),
   links: [
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/firew-fireyhun-641407208/' },
     { label: 'GitHub', href: 'https://github.com/FruitNinja156' },
@@ -127,5 +128,5 @@ window.fmt = ym => {
 };
 window.logo = (o, cls = 'logo') =>
   `<span class="${cls}${o.bleed ? ' bleed' : ''}" aria-hidden="true"><b>${esc(o.mono)}</b>${
-    o.img ? `<img src="${esc(BASE + o.img)}" alt="" onerror="this.remove()">`
-    : o.logo ? `<img src="https://www.google.com/s2/favicons?domain=${esc(o.logo)}&sz=128" alt="" onerror="this.remove()">` : ''}</span>`;
+    o.img ? `<img src="${esc(BASE + o.img)}" alt="" draggable="false">`
+    : o.logo ? `<img src="https://www.google.com/s2/favicons?domain=${esc(o.logo)}&sz=128" alt="" draggable="false" referrerpolicy="no-referrer">` : ''}</span>`;
